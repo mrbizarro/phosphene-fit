@@ -1,0 +1,37 @@
+{
+  "name": "phosphene-fit",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mr. Bizarro",
+  "description": "Zero-telemetry CLI that inspects your Apple Silicon Mac (chip, unified memory, macOS GPU wired limit, free SSD) and shows which local AI video, image, speech, music, LLM, and NLE stacks fit with zero swap.",
+  "bin": {
+    "phosphene-fit": "./bin/phosphene-fit.mjs"
+  },
+  "files": [
+    "bin/phosphene-fit.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/phosphene-fit.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://phosphene.video/memory-planner/",
+  "repository": "github:mrbizarro/phosphene-fit",
+  "bugs": "https://github.com/mrbizarro/phosphene-fit/issues",
+  "keywords": [
+    "apple-silicon",
+    "mlx",
+    "mac-studio",
+    "unified-memory",
+    "local-ai",
+    "ai-video",
+    "ltx",
+    "davinci-resolve",
+    "phosphene"
+  ]
+}
