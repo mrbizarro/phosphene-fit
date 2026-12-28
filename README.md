@@ -12,6 +12,16 @@ Inspect your own Mac right now:
 npx github:mrbizarro/phosphene-fit
 ```
 
+On npm 12+ (where `allow-git` defaults to `none`), pass `--allow-git=all` or run directly with Node:
+
+```bash
+npx --allow-git=all github:mrbizarro/phosphene-fit
+```
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/mrbizarro/phosphene-fit/main/bin/phosphene-fit.mjs | node --input-type=module -
+```
+
 Simulate any Apple Silicon Mac before buying a $4,000-$10,000 Mac Studio or MacBook Pro:
 
 ```bash
