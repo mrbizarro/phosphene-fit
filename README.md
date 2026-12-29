@@ -1,5 +1,7 @@
 # phosphene-fit
 
+**English** · [日本語](./README.ja.md) · [简体中文](./README.zh-CN.md) · [Deutsch](./README.de.md) · [Français](./README.fr.md) · [Español](./README.es.md) · [한국어](./README.ko.md)
+
 Zero-telemetry, 100% offline CLI that inspects your Apple Silicon Mac (chip, unified memory, macOS GPU wired limit, free SSD) and shows which local AI video, image, speech, music, LLM, and NLE stacks fit with zero swap.
 
 Runs straight from Node 18+ with **zero dependencies** and **zero network requests**.
